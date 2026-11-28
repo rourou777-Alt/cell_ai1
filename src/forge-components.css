@@ -503,3 +503,15 @@
   margin-top: 0.5rem;
   font-size: 0.85rem;
 }
+
+/* Revue de diff */
+.review-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
+.review-item { border: 1px solid var(--f-border, #333); border-left-width: 4px; border-radius: 6px; padding: 0.75rem 1rem; }
+.review-bloquant { border-left-color: var(--f-error, #e5484d); }
+.review-important { border-left-color: var(--f-warning, #f5a524); }
+.review-mineur { border-left-color: var(--f-muted, #888); }
+.review-head { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-bottom: 0.35rem; }
+.review-loc { font-size: 0.8rem; opacity: 0.8; word-break: break-all; }
+.review-title { display: block; margin-bottom: 0.25rem; }
+.review-text { margin: 0.25rem 0 0; line-height: 1.5; }
+.review-fix { opacity: 0.85; }
