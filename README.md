@@ -27,3 +27,18 @@ npm run dev
 - TypeScript
 - React
 - Tailwind CSS
+
+## Forge: local generation server
+
+The web interface drives the Forge generator running on your own machine
+(cargo and Godot are required, so generation cannot run on the hosted site).
+
+```sh
+cd engine
+npm run server
+```
+
+The server listens on `http://localhost:3001`. The address is editable in the
+interface under "Adresse du serveur Forge local" and is remembered in your
+browser. The Rust generator, the cell simulation and the Python tools all live
+in `engine/`; see `engine/README.md` for details.
