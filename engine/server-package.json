@@ -1,0 +1,8 @@
+{
+  "name": "forge-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "server": "node server.mjs"
+  }
+}

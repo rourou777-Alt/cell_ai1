@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Forge
+- The UI calls the user's local Forge server (engine/server.mjs) at an address saved in the browser; generation needs cargo/Godot, which cannot run on the hosted runtime.
+- engine/ holds the original Rust/Python/Node source from Bolt; it is not part of the web build.
+- Forge CSS variables use the --f- prefix to avoid clashing with shadcn tokens.

@@ -1,0 +1,8 @@
+{
+  "name": "scarcity",
+  "environment": {"resource_regeneration": 0.1},
+  "commands": [
+    {"cmd": "activate", "cell_id": 0},
+    {"cmd": "assign_task", "cell_id": 0, "weight": 8.0}
+  ]
+}

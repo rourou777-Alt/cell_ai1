@@ -1,0 +1,17 @@
+(
+    tick_rate_hz: 10.0,
+    simulation_speed: 1.0,
+    seed: 42,
+    listen_addr: "127.0.0.1:7878",
+    // Must stay false unless you deliberately expose the (unauthenticated) protocol
+    // on a non-loopback address.
+    allow_remote: false,
+    grid_width: 32,
+    grid_height: 24,
+    // Total task weight that completes the mission.
+    mission_target: 25.0,
+    max_clients: 16,
+    client_idle_timeout_secs: 300,
+    resource_regeneration: 0.1,
+    // summary_path: Some("mission_summary.ron"),
+)

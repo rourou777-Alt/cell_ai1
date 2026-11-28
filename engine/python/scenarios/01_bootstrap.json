@@ -1,0 +1,8 @@
+{
+  "name": "bootstrap",
+  "commands": [
+    {"cmd": "activate", "cell_id": 0},
+    {"cmd": "assign_task", "cell_id": 0, "weight": 4.0},
+    {"cmd": "broadcast", "from": 0, "message": "bootstrap"}
+  ]
+}

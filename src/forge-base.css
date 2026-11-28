@@ -1,0 +1,47 @@
+:root {
+  --f-bg: #f5f3f0;
+  --f-surface: #ffffff;
+  --f-surface-alt: #faf9f7;
+  --f-border: #e2ddd5;
+  --f-border-strong: #c9c2b8;
+  --f-text: #2b2620;
+  --f-text-muted: #6b6358;
+  --f-text-faint: #9a9088;
+  --f-accent: #b8732a;
+  --f-accent-hover: #a06522;
+  --f-accent-soft: #f0e6d8;
+  --f-success: #4a7c4e;
+  --f-success-soft: #e8f0e8;
+  --f-error: #b04030;
+  --f-error-soft: #f5e8e6;
+  --f-warning: #c08820;
+  --f-warning-soft: #f8f0e0;
+  --f-steel: #6a6f76;
+  --f-steel-soft: #eceef0;
+  --f-shadow: 0 1px 3px rgba(43, 38, 32, 0.06);
+  --f-shadow-md: 0 2px 8px rgba(43, 38, 32, 0.08);
+  --f-radius: 6px;
+  --f-radius-sm: 4px;
+  --f-font: "Georgia", "Times New Roman", serif;
+  --f-font-mono: "SF Mono", "Monaco", "Consolas", monospace;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--f-font);
+  background: var(--f-bg);
+  color: var(--f-text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.forge-app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}

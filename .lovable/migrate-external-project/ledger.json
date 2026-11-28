@@ -1,0 +1,7 @@
+[
+ {"capability":"web UI (Generation, Diagnostic, Mémoire tabs)","source":"ui/","outcome":"migrate","status":"done","next_action":"none"},
+ {"capability":"local API server (server.mjs -> cargo forge CLI)","source":"server.mjs","outcome":"preserve as local service; UI calls it at configurable address","status":"done","next_action":"user runs `npm run server` locally inside engine/"},
+ {"capability":"Rust simulation + forge CLI, python tools","source":"src/, forge/, python/","outcome":"preserve as source in engine/","status":"done","next_action":"none"},
+ {"capability":"database / records / auth / storage / secrets / webhooks / schedules","source":"none detected","outcome":"not applicable","status":"verified","next_action":"none"},
+ {"capability":"verification","source":"-","outcome":"UI renders and calls local server","status":"done","next_action":"live generation needs user's local server"}
+]

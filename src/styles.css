@@ -8,6 +8,8 @@
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
+@import "./forge-base.css";
+@import "./forge-components.css";
 
 @custom-variant dark (&:is(.dark *));
 
