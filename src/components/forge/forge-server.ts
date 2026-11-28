@@ -13,3 +13,13 @@ export function setForgeServer(url: string): void {
 export function forgeUrl(path: string): string {
   return getForgeServer() + path;
 }
+
+const NETWORK_FAIL = /failed to fetch|networkerror|network request failed|load failed|err_connection/i;
+
+export function describeFetchError(err: unknown): string {
+  const message = err instanceof Error ? err.message : String(err ?? "");
+  if (NETWORK_FAIL.test(message)) {
+    return `Serveur Forge local injoignable sur ${getForgeServer()}.\nLance npm run server dans le dossier engine, puis réessaie.`;
+  }
+  return message || "Erreur de connexion";
+}

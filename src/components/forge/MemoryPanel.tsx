@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { forgeUrl } from "./forge-server";
+import { forgeUrl, describeFetchError } from "./forge-server";
 import type { MemoireStats } from "./types";
 
 export default function MemoryPanel() {
@@ -19,7 +19,7 @@ export default function MemoryPanel() {
         setError(data.error || "Mémoire indisponible");
       }
     } catch (err) {
-      setError(err instanceof Error ? err.message : "Erreur de connexion");
+      setError(describeFetchError(err));
     } finally {
       setLoading(false);
     }

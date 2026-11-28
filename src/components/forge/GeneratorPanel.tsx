@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { forgeUrl } from "./forge-server";
+import { forgeUrl, describeFetchError } from "./forge-server";
 import type { GenerationOptions, GenerationResult } from "./types";
 
 interface Props {
@@ -31,7 +31,7 @@ export default function GeneratorPanel({ options, setOptions }: Props) {
       setResult({
         success: false,
         output: "",
-        error: err instanceof Error ? err.message : "Erreur de connexion",
+        error: describeFetchError(err),
         duration: 0,
       });
     } finally {

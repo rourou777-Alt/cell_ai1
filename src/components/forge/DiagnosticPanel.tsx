@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { forgeUrl } from "./forge-server";
+import { forgeUrl, describeFetchError } from "./forge-server";
 import type { DiagnosticResult } from "./types";
 
 export default function DiagnosticPanel() {
@@ -23,7 +23,7 @@ export default function DiagnosticPanel() {
       setResult({
         success: false,
         diagnostic: "",
-        error: err instanceof Error ? err.message : "Erreur de connexion",
+        error: describeFetchError(err),
       });
     } finally {
       setLoading(false);
